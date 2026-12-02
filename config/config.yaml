@@ -62,7 +62,7 @@ channels:
     polls:
       - name: friday_event
         label: "Пятничный ивент"
-        duration_hours: 72
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -155,7 +155,7 @@ channels:
     polls:
       - name: friday_event
         label: "Пятничный ивент"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -166,7 +166,7 @@ channels:
             emoji: "❌"
       - name: saturday_event
         label: "Субботний ивент"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -177,7 +177,7 @@ channels:
             emoji: "❌"
       - name: training
         label: "Полковая тренировка"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -188,7 +188,7 @@ channels:
             emoji: "❌"
       - name: battle_event
         label: "Ивент-Реконструкция"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -199,7 +199,7 @@ channels:
             emoji: "❌"
       - name: vacation_event
         label: "Отпуск"
-        duration_hours: 72
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Ура!"
@@ -262,7 +262,7 @@ channels:
     polls:
       - name: friday_event
         label: "Пятничный ивент"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -276,7 +276,7 @@ channels:
             emoji_id: "1528802825599975514"
       - name: saturday_event
         label: "Субботний ивент"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -290,7 +290,7 @@ channels:
             emoji_id: "1528802825599975514"
       - name: training
         label: "Полковая тренировка"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -304,7 +304,7 @@ channels:
             emoji_id: "1528802825599975514"
       - name: battle_event
         label: "Ивент-Реконструкция"
-        duration_hours: 96
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Иду"
@@ -318,7 +318,7 @@ channels:
             emoji_id: "1528802825599975514"
       - name: vacation_event
         label: "Отпуск"
-        duration_hours: 72
+        duration_hours: 120
         allow_multiselect: false
         answers:
           - text: "Ура!"
